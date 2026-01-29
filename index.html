@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" id="city-input" placeholder="اكتب اسم المدينة">
+            <button id="search-btn"> بحث </button>
+        </div>
+        <div class="weather" id="weather-box" style="display: none;">
+            <img src="" id="weather-icon" alt="حالة الطقس">
+            <h1 id="temp">22°C</h1>
+            <h2 id="city-name">القاهرة</h2>
+            <div class="details">
+                <div class="col">
+                    <p id="humidity">50%</p>
+                    <p>الرطوبة</p>
+        </div>
+        <div class="col">
+                    <p id="wind">15 km/h</p>
+                    <p>سرعة الرياح</p>
+                </div>
+    </div>
+    </div>
+        </div>
+        <p id="error-msg" style="color: red; margin-top: 10px; display: none;">اسم المدينة غير صحيح!</p>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
